@@ -1,0 +1,7 @@
+# Ignore local editor and generated project files.
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+*.pyc
+artifacts/

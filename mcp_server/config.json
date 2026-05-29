@@ -1,0 +1,4 @@
+{
+  "default_query_limit": 500,
+  "statement_timeout_ms": 30000
+}

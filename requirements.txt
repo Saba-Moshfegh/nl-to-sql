@@ -1,0 +1,7 @@
+aiofiles
+asyncpg
+fastmcp
+mcp
+openai
+pydantic>=2
+sqlglot

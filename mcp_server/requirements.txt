@@ -1,0 +1,4 @@
+aiofiles
+asyncpg
+fastmcp
+sqlglot
